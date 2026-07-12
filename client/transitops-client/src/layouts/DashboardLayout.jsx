@@ -1,20 +1,25 @@
 import Sidebar from "../components/Sidebar";
 import Navbar from "../components/Navbar";
+import Dashboard from "../pages/Dashboard";
 
 export default function DashboardLayout() {
   return (
-    <div className="flex h-screen">
+    <div className="flex h-screen bg-gray-100">
+
       <Sidebar />
 
       <div className="flex-1 flex flex-col">
+
         <Navbar />
 
-        <main className="p-6 bg-gray-100 flex-1">
-          <h1 className="text-3xl font-bold">
-            Welcome to TransitOps 🚛
-          </h1>
+        <main className="flex-1 p-8 overflow-auto">
+
+          <Dashboard />
+
         </main>
+
       </div>
+
     </div>
   );
 }
